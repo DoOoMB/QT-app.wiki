@@ -9,7 +9,7 @@
 ![photo_2026-03-05_11-00-58](https://github.com/user-attachments/assets/48caa7db-2617-43c7-81ea-768bc77c04eb)
 
 ### Диаграмма классов 
-<img width="1668" height="522" alt="Диаграмма классов" src="https://github.com/user-attachments/assets/683117c5-f721-4221-93a4-2e7eb1a37ced" />
+<img width="1000" height="522" alt="Диаграмма классов " src="https://github.com/user-attachments/assets/9c767c21-50ce-4763-97b9-099ba57f9980" />
 
 ### Стратегия Тестирования
 
