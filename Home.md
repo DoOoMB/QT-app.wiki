@@ -8,7 +8,7 @@
 ### Usecase диаграмма
 
 ### Диаграмма классов 
-<img width="8232" height="2745" alt="Диаграмма классов" src="https://github.com/user-attachments/assets/938badbe-01b3-4885-b40d-641a54b032de" />
+<img width="3000" height="500" alt="Диаграмма классов" src="https://github.com/user-attachments/assets/938badbe-01b3-4885-b40d-641a54b032de" />
 ### Стратегия Тестирования
 
 ## Ход работы
