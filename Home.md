@@ -6,7 +6,7 @@
 1. [Бабченко Дмитрий](https://github.com/pingvin2007)
 ## Документация
 ### Usecase диаграмма
-<img width="1537" height="565" alt="Снимок экрана 2026-03-19 111451" src="https://github.com/user-attachments/assets/40e31a05-b680-4082-a013-013210635e17" />
+<img width="1450" height="720" alt="image" src="https://github.com/user-attachments/assets/f17427c9-3ba8-4595-8e3c-e291e3d0db3f" />
 
 
 ### Диаграмма классов 
