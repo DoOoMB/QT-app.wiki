@@ -6,7 +6,8 @@
 1. [Бабченко Дмитрий](https://github.com/pingvin2007)
 ## Документация
 ### Usecase диаграмма
-<img width="2000" height="821" alt="use-case" src="https://github.com/user-attachments/assets/4c3c31f3-42cb-44fd-94d3-9e54daf57215" />
+<img width="2000" height="821" alt="use-case" src="https://github.com/user-attachments/assets/618dc884-1dbf-4d0c-8c9d-f7f5e745063d" />
+
 
 
 
