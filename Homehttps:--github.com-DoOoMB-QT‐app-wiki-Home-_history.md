@@ -11,7 +11,7 @@
 
 
 ### Диаграмма классов 
-<img width="1000" height="522" alt="Диаграмма классов " src="https://github.com/user-attachments/assets/9c767c21-50ce-4763-97b9-099ba57f9980" />
+
 
 ### Стратегия Тестирования
 
