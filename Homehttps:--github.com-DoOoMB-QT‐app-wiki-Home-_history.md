@@ -17,6 +17,13 @@
 
 ### Стратегия Тестирования
 https://github.com/DoOoMB/QT-app/blob/Documents/QT-app_manual_tests.xlsx
+### Структура гит
+<img width="1537" height="818" alt="zavozik" src="https://github.com/user-attachments/assets/e52e3119-a958-4c88-9a1d-fe6f8c0da1b8" />
+
+Из ветки server производится merge в ветку main, для этого проводится тестирование этой версии сервера\
+Из ветки client производится merge в ветку main, для этого проводится тестирование этой версии клиента\
+Ветка Documents отделена от остальных веток, она никуда не сливается\
+Запрос на merge может отправить любой
 
 ## Ход работы
 ### 26.02 - 05.03
