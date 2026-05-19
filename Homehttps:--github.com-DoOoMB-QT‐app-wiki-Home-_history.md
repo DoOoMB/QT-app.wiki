@@ -16,6 +16,7 @@
 <img width="2000" height="1500" alt="Диаграмма классов клиент (1)" src="https://github.com/user-attachments/assets/f57f18e5-3339-4d11-af44-a0787791373e" />
 
 ### Стратегия Тестирования
+https://github.com/DoOoMB/QT-app/blob/Documents/QT-app_manual_tests.xlsx
 
 ## Ход работы
 ### 26.02 - 05.03
