@@ -25,6 +25,10 @@ https://github.com/DoOoMB/QT-app/blob/Documents/QT-app_manual_tests.xlsx
 Ветка Documents отделена от остальных веток, она никуда не сливается\
 Запрос на merge может отправить любой
 
+### Документация doxygen
+
+https://dooomb.github.io/QT-app/
+
 ## Ход работы
 ### 26.02 - 05.03
 
